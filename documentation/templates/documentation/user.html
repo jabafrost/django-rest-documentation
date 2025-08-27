@@ -1,0 +1,86 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Endpoint</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <ul>
+                <li>
+                    <a href="/">Back to Index</a>
+                </li>
+            </ul>
+        </div>
+        <h1>User Endpoint</h1>
+    </div>
+    <div class="main">
+        <h2>GET /api/auth/user/</h2>
+        <p>The user endpoint retrieves the authenticated user’s information.</p>
+
+        <h3 class="h3-endpoint">Request Method</h3>
+        <p><strong>HTTP Method:</strong> GET</p>
+
+        <h3 class="h3-endpoint">Request Example</h3>
+        <pre>
+            GET /api/auth/user/
+            Authorization: Token your_auth_token
+        </pre>
+
+        <h3 class="h3-endpoint">Response Example</h3>
+        <p>On success, the server responds with the user’s data:</p>
+        <pre>
+            {
+                "pk": 1,
+                "username": "johndoe",
+                "email": "johndoe@example.com",
+                "first_name": "John",
+                "last_name": "Doe"
+            }
+        </pre>
+
+        <p>If the request is unauthorized, the server responds with an error message:</p>
+        <pre>
+            {
+                "detail": "Authentication credentials were not provided."
+            }
+        </pre>
+
+        <h3 class="h3-endpoint">Notes</h3>
+        <ul>
+            <li>The user must be authenticated to access this endpoint. Include the 'Authorization' header with a valid token.</li>
+            <li>This endpoint provides read-only access to the authenticated user’s details.</li>
+            <li>If the user is not authenticated, an error response is returned.</li>
+        </ul>
+    </div>
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About</h3>
+                <p>This site documents dj-rest-auth endpoints for seamless integration of authentication and account management features into Django projects.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="https://github.com/jazzband/dj-rest-auth" target="_blank">dj-rest-auth on GitHub</a></li>
+                    <li><a href="https://www.django-rest-framework.org/" target="_blank">Django REST Framework</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: JoseAbarcaFrost@documentation6.com</p>
+                <p>Phone: +61 111 222 123</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 dj-rest-auth Documentation. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

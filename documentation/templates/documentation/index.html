@@ -1,0 +1,74 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation Index</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="header">
+        <div class="image1">
+            <img src="{% static 'images/logo.webp' %}" alt="API Documentation Graphic">
+        </div>  
+        <h1 class="site-title">dj-rest-auth API Documentation</h1>
+        <div class="nav">
+            <ul> <label class="Endpoints">API - ENDPOINTS</label>
+                <li><a href="/login">Login</a></li>
+                <li><a href="/logout">Logout</a></li>
+                <li><a href="/register">Register</a></li>
+                <li><a href="/password_reset">Password Reset</a></li>
+                <li><a href="/password_reset_confirm">Password Reset Confirm</a></li>
+                <li><a href="/password_change">Password Change</a></li>
+                <li><a href="/user">User</a></li>              
+            </ul>        
+        </div>
+    </div>
+    <div class="main">
+        <div class="main-row1">
+            <div class="text1">
+                <h2>Welcome to the dj-rest-auth Documentation</h2>
+                <p>This site provides detailed documentation for dj-rest-auth endpoints, enabling seamless integration of authentication and account management features in your Django projects.</p>
+            </div>
+        </div>
+        <div class="main-row2">
+            <p>Explore detailed information about each dj-rest-auth endpoint, including request/response examples and usage notes.</p>
+            <ul>
+                <li><a href="/login">Login</a></li>
+                <li><a href="/logout">Logout</a></li>
+                <li><a href="/register">Register</a></li>
+                <li><a href="/password_reset">Password Reset</a></li>
+                <li><a href="/password_reset_confirm">Password Reset Confirm</a></li>
+                <li><a href="/password_change">Password Change</a></li>
+                <li><a href="/user">User</a></li>                
+            </ul>
+        </div>
+    </div>
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About</h3>
+                <p>This site documents dj-rest-auth endpoints for seamless integration of authentication and account management features into Django projects.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="https://github.com/jazzband/dj-rest-auth" target="_blank">dj-rest-auth on GitHub</a></li>
+                    <li><a href="https://www.django-rest-framework.org/" target="_blank">Django REST Framework</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: JoseAbarcaFrost@documentation6.com</p>
+                <p>Phone: +61 111 222 123</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 dj-rest-auth Documentation. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

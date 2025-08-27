@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.header {
+    background-color: #374637;
+    color: #fff;
+    padding: 2em 10em;
+}
+
+.Endpoints{
+    padding: 1em;
+    font-weight: bold;
+}
+
+.site-title{
+    margin-left: 5em;
+}
+
+.nav ul {
+    list-style: none;
+    padding: 1.5em;
+}
+
+.nav li {
+    display: inline;
+    padding: 0.7em;
+    background-color: #213021;
+    border-radius: 4px;
+}
+
+.nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav li:hover{
+    background-color: rgb(173, 0, 0);
+    padding: 0.7em;
+    border-radius: 4px;
+}
+
+.main {
+    background-color: #f8f7f4;
+    padding: 6em 23em;
+}
+
+.main-row1{
+    display: flex;
+}
+
+.text1{
+    width: 40vw;
+    text-align: justify;
+    font-size: 1.2em;
+    line-height: 1.5;
+    margin: 2em;
+}
+
+.main-row2{
+    padding: 2em;
+}
+
+.main-row2 li{
+    margin: 0.3em 0;
+}
+
+.main-row2 a{
+    text-decoration: none;
+    color: #109710;
+    font-weight: bold;
+}
+
+.image1{
+    float: left;
+}
+
+.footer {
+    background-color: #333;
+    color: white;
+    padding: 2em 0;
+    font-size: 0.9em;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 70vw;
+    margin: 0 auto;
+    padding: 0 3em;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 8vw;
+    margin: 1.5em;
+    text-align: justify;
+}
+
+.footer-section h3 {
+    color: #66cf66;
+    margin-bottom: 0.5em;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin: 0.5em 0;
+}
+
+.footer-section ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+    text-decoration: underline;
+    color: #0073e6;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 1em;
+    border-top: 1px solid #444;
+    margin-top: 1.5em;
+}
+
+
+pre {
+    background-color: #e4e4e4;
+    padding: 1em;
+    border: 1px solid #ddd;
+    overflow-x: auto;
+    border-radius: 4px;
+    margin: 0.3em;
+}
+
+.endpoint-txt{
+    margin: 1em;
+}
+
+.h3-endpoint{
+    margin:1em 0;
+}

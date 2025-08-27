@@ -1,0 +1,74 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logout Endpoint</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <ul>
+                <li>
+                    <a href="/">Back to Index</a>
+                </li>
+            </ul>
+        </div>
+        <h1>Logout Endpoint</h1>
+    </div>
+    <div class="main">
+        <h2>POST /api/auth/logout/</h2>
+        <p>The logout endpoint allows users to log out by invalidating their authentication token or session.</p>
+
+        <h3 class="h3-endpoint">Request Method</h3>
+        <p><strong>HTTP Method:</strong> POST</p>
+
+        <h3 class="h3-endpoint">Request Example</h3>
+        <pre>
+POST /api/auth/logout/
+Authorization: Token <your-auth-token>
+        </pre>
+
+        <h3 class="h3-endpoint">Response Example</h3>
+        <p>On successful logout, the server returns:</p>
+        <pre>
+{
+    "detail": "Successfully logged out."
+}
+        </pre>
+
+        <h3 class="h3-endpoint">Notes</h3>
+        <ul>
+            <li>This endpoint requires authentication via a valid token or session.</li>
+            <li>Ensure the 'Authorization' header is included when using token-based authentication.</li>
+        </ul>
+    </div>
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About</h3>
+                <p>This site documents dj-rest-auth endpoints for seamless integration of authentication and account management features into Django projects.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="https://github.com/jazzband/dj-rest-auth" target="_blank">dj-rest-auth on GitHub</a></li>
+                    <li><a href="https://www.django-rest-framework.org/" target="_blank">Django REST Framework</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: JoseAbarcaFrost@documentation6.com</p>
+                <p>Phone: +61 111 222 123</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 dj-rest-auth Documentation. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>

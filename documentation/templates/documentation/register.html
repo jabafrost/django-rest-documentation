@@ -1,0 +1,94 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Endpoint</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="header">
+        <div class="nav">
+            <ul>
+                <li>
+                    <a href="/">Back to Index</a>
+                </li>
+            </ul>
+        </div>
+        <h1>Register Endpoint</h1>
+    </div>
+    <div class="main">
+        <h2>POST /api/auth/registration/</h2>
+        <p>The register endpoint allows new users to create an account by providing their details.</p>
+
+        <h3 class="h3-endpoint">Request Method</h3>
+        <p><strong>HTTP Method:</strong> POST</p>
+
+        <h3 class="h3-endpoint">Request Example</h3>
+        <pre>
+            POST /api/auth/registration/
+            Content-Type: application/json
+
+            {
+                "username": "new_username",
+                "email": "user@example.com",
+                "password1": "your_password",
+                "password2": "your_password"
+            }
+        </pre>
+
+        <h3 class="h3-endpoint">Response Example</h3>
+        <p>On successful registration, the server returns:</p>
+        <pre>
+            {
+                "key": "your_authentication_token"
+            }
+        </pre>
+
+        <p>If there are errors, the response includes validation messages. For example:</p>
+        <pre>
+            {
+                "password1": [
+                    "This password is too common."
+                ],
+                "email": [
+                    "Enter a valid email address."
+                ]
+            }
+        </pre>
+
+        <h3 class="h3-endpoint">Notes</h3>
+        <ul>
+            <li>Passwords must match and meet security requirements (e.g., minimum length, complexity).</li>
+            <li>The 'Content-Type' header must be set to 'application/json'.</li>
+            <li>Ensure email uniqueness; the system will reject duplicate emails.</li>
+        </ul>
+    </div>
+    <div class="footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About</h3>
+                <p>This site documents dj-rest-auth endpoints for seamless integration of authentication and account management features into Django projects.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Links</h3>
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="https://github.com/jazzband/dj-rest-auth" target="_blank">dj-rest-auth on GitHub</a></li>
+                    <li><a href="https://www.django-rest-framework.org/" target="_blank">Django REST Framework</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: JoseAbarcaFrost@documentation6.com</p>
+                <p>Phone: +61 111 222 123</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 dj-rest-auth Documentation. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
